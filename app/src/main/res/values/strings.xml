@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">WorkshopFotografi</string>
+    <string name="judul_workshop">Workshop Fotografi</string>
+    <string name="subjudul_workshop">Pendaftaran Peserta Workshop</string>
+    <string name="label_nama">Nama Lengkap</string>
+    <string name="hint_nama">Masukkan nama Anda</string>
+    <string name="label_usia">Usia (Tahun)</string>
+    <string name="hint_usia">Masukkan usia Anda</string>
+    <string name="tombol_kirim">Kirim Data</string>
+    <string name="tombol_info">Info Event</string>
+    <string name="error_nama_kosong">Nama tidak boleh kosong</string>
+    <string name="error_usia_kosong">Usia tidak boleh kosong</string>
+    <string name="toast_data_belum_lengkap">Mohon lengkapi semua data</string>
+    <string name="error_usia_tidak_valid">Usia tidak valid</string>
+    <string name="error_usia_negatif">Usia tidak boleh negatif</string>
+    <string name="toast_usia_tidak_valid">Usia yang dimasukkan tidak valid</string>
+    <string name="url_info_event">https://www.instagram.com</string>
+    <string name="toast_browser_tidak_ada">Aplikasi browser tidak ditemukan</string>
+    <string name="toast_data_tidak_ditemukan">Data tidak ditemukan</string>
+    <string name="pesan_berhasil">Selamat %1$s (%2$d tahun), Anda berhasil mendaftar!</string>
+    <string name="judul_hasil_form">Hasil Pendaftaran</string>
+    <string name="tombol_kembali">Kembali</string>
+</resources>
